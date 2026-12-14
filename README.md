@@ -2,7 +2,7 @@
 
 **AI Product Engineer & Senior Full-Stack Engineer.** I build AI agents end to end, from customer discovery to production metrics. Based in Curitiba, Brazil, working remotely (UTC-3).
 
-🌐 [antoniooliveira.dev](https://antoniooliveira.dev) · 💼 [LinkedIn](https://www.linkedin.com/in/antonio-oliveira-software-engineer/) · ✉️ [antonioeduardo1998@gmail.com](mailto:antonioeduardo1998@gmail.com)
+🌐 [antoniooliveira.dev](https://antoniooliveira.dev) · 💼 [LinkedIn](https://www.linkedin.com/in/antonio-oliveira-software-engineer/) · ✉️ [hello@antoniooliveira.dev](mailto:hello@antoniooliveira.dev)
 
 ## What I do
 
