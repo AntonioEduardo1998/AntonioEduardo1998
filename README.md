@@ -1,49 +1,30 @@
-<div> 
-<img align="right" height="500em" src="https://raw.githubusercontent.com/gist/AntonioEduardo1998/66c099c63c9d2e1dc8119b25f2248dc0/raw/52a9b47e8d2140b81f5f1c6dffbd8d75bfaf4785/githubcard.svg"/>
-<h1 align="left"> <img src="https://raw.githubusercontent.com/kaueMarques/kaueMarques/master/hi.gif" height="30px" width="30px"> Antonio Eduardo R. Oliveira</h1>
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=AntonioEduardo1998&color=blue" alt="Profile views" /> </p>
- 
+# Hi, I'm Antonio Oliveira 👋
 
-- Web Developer focused on front-end.
+**AI Product Engineer & Senior Full-Stack Engineer.** I build AI agents end to end, from customer discovery to production metrics. Based in Curitiba, Brazil, working remotely (UTC-3).
 
-- Currently working at Omnichat LTDA.
+🌐 [antoniooliveira.dev](https://antoniooliveira.dev) · 💼 [LinkedIn](https://www.linkedin.com/in/antonio-oliveira-software-engineer/) · ✉️ [antonioeduardo1998@gmail.com](mailto:antonioeduardo1998@gmail.com)
 
- <br><br>
- <br><br>
+## What I do
 
-## 🛠 &nbsp;Tech Stack
+I've been at [OmniChat](https://omni.chat) since 2021, fully remote. I started as Product Engineer I, became tech lead of the platform team (3 engineers), and today I'm an AI Product Engineer on the retail team, building sales and after-sales AI agents.
 
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)&nbsp;
-![Typescript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)&nbsp;
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)&nbsp;
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)&nbsp;
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)&nbsp;
-![SASS](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)&nbsp;
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)&nbsp;
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)&nbsp;
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)&nbsp;
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)&nbsp;
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)&nbsp;
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)&nbsp;
+- **AI agents in production:** a quote-building feature that reads a customer's product list and quotes all of it, cutting handoffs to human sales reps by ~14%.
+- **Multimodal:** image, file and video recognition (FFmpeg + multimodal LLMs) to detect product defects.
+- **Quality:** RAG over company knowledge, and agent evals with LangWatch and assistant-eval.
+- **Cloud costs:** ~US$20k/year saved on AWS by moving Lambdas from REST to HTTP APIs and retuning auto scaling.
+- **Developer speed:** CI cut from ~50 to ~20 minutes by restructuring the web app into domain-driven design on Nx. A backoffice rebuilt from Angular to React/Next.js in ~1 week with AI-assisted development.
 
+My workflow has been AI-native since early 2025: Claude Code and spec-driven development today, Cursor and Codex before. I've run internal workshops to bring these workflows to other teams.
 
+## Stack
 
-<br><br>
-&nbsp;
-## ⚙️ &nbsp;GitHub Analytics
+- **AI:** LLMs, RAG, OpenAI API, OpenRouter, Google ADK, LangWatch
+- **Back end & cloud:** TypeScript, Node.js, AWS (Lambda, API Gateway, DynamoDB, Timestream), microservices, Databricks
+- **Front end:** Angular, React, Next.js, RxJS, design systems
+- **Tooling:** Nx, Jest, Git, Claude Code
 
-<p align="left">
-<img width="530em" src="https://github-readme-stats.vercel.app/api?username=AntonioEduardo1998&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="antonioeduardo1998's stats"/>
-<img width="530em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AntonioEduardo1998&layout=compact&theme=tokyonight&include_all_commits=true&count_private=true" alt="antonioeduardo1998's most languages"/>
-</p>
+## Open to
 
-<br><br>
+Remote Senior / AI Product Engineer roles, contract or full-time via EOR, with overlap with US and European hours.
 
-## 💬 &nbsp;Social Links
-
-<p align="left" style="background:yellow">
-<a href="https://www.linkedin.com/in/antonio-eduardo-ribeiro-de-oliveira-9a7278127/" target="_blank">
-  <img align="center" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin"/>
-</a>
-</p>
-
+> Most of my work lives in private company repositories. See [antoniooliveira.dev](https://antoniooliveira.dev) for my full experience and résumé.
